@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-30",
+  "fetchedAt": "2026-12-02",
   "source": "openrouter.ai public models API",
   "models": {
     "claude-fable-5": {
@@ -33,8 +33,8 @@
       "contextK": 200
     },
     "gpt-5-6-sol": {
-      "priceIn": 4,
-      "priceOut": 20,
+      "priceIn": 5,
+      "priceOut": 30,
       "contextK": 1050
     },
     "gpt-5-6-terra": {
@@ -77,11 +77,6 @@
       "priceOut": 1.5,
       "contextK": 1049
     },
-    "gemini-2-5-flash": {
-      "priceIn": 0.3,
-      "priceOut": 2.5,
-      "contextK": 1049
-    },
     "grok-4-5": {
       "priceIn": 2,
       "priceOut": 6,
@@ -93,8 +88,8 @@
       "contextK": 1000
     },
     "deepseek-v4-pro": {
-      "priceIn": 0.769,
-      "priceOut": 1.585,
+      "priceIn": 0.754,
+      "priceOut": 1.51,
       "contextK": 1049
     },
     "deepseek-v3-2": {
