@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04",
+  "fetchedAt": "2026-12-05",
   "source": "openrouter.ai public models API",
   "models": {
     "claude-fable-5": {
@@ -88,13 +88,13 @@
       "contextK": 1000
     },
     "deepseek-v4-pro": {
-      "priceIn": 0.869,
-      "priceOut": 1.522,
+      "priceIn": 0.89,
+      "priceOut": 1.507,
       "contextK": 1049
     },
     "deepseek-v3-2": {
-      "priceIn": 0.259,
-      "priceOut": 0.8,
+      "priceIn": 0.28,
+      "priceOut": 0.42,
       "contextK": 164
     },
     "mistral-large-3": {
