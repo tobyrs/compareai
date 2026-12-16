@@ -88,8 +88,8 @@
       "contextK": 1000
     },
     "deepseek-v4-pro": {
-      "priceIn": 0.581,
-      "priceOut": 1.524,
+      "priceIn": 0.837,
+      "priceOut": 1.537,
       "contextK": 1049
     },
     "deepseek-v3-2": {
