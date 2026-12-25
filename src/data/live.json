@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24",
+  "fetchedAt": "2026-12-25",
   "source": "openrouter.ai public models API",
   "models": {
     "claude-fable-5": {
@@ -89,7 +89,7 @@
     },
     "deepseek-v4-pro": {
       "priceIn": 0.89,
-      "priceOut": 1.502,
+      "priceOut": 1.507,
       "contextK": 1049
     },
     "deepseek-v3-2": {
